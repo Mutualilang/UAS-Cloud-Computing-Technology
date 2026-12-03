@@ -1,0 +1,9 @@
+name,change,environment,imgsz,epochs,patience,batch,seed,precision,recall,mAP50,mAP50-95,decision
+m1_seed0,baseline,local ultralytics 8.4.225 RTX 4060 Ti,640,100,30,8,0,0.618,0.542,0.562,0.270,baseline
+m1_seed1,baseline (seed 1),local ultralytics 8.4.225 RTX 4060 Ti,640,100,30,8,1,0.518,0.564,0.540,0.254,seed variation
+r1_imgsz960,imgsz 640->960,local ultralytics 8.4.225 RTX 4060 Ti,960,100,30,8,0,0.534,0.493,0.530,0.254,not better than baseline
+r2_brightness,hsv_v 0.6,local ultralytics 8.4.225 RTX 4060 Ti,640,100,30,8,0,0.534,0.571,0.550,0.264,not better than baseline
+r3_model_m,yolo26s->yolo26m,local ultralytics 8.4.225 RTX 4060 Ti,640,100,30,8,0,0.690,0.490,0.559,0.255,not better than baseline
+d1_newdata_s0,+85 new train images,Colab ultralytics 8.4.226 Tesla T4,640,100,30,16,0,0.481,0.616,0.574,0.273,chosen as M2 (seed 0)
+d1_newdata_s1,+85 new train images (seed 1),Colab ultralytics 8.4.226 Tesla T4,640,100,30,16,1,0.655,0.516,0.567,0.278,M2 (seed 1)
+d2_newdata_m,new data + yolo26m,Colab ultralytics 8.4.226 Tesla T4,640,100,30,16,0,0.595,0.564,0.574,0.274,not chosen (44 MB no mAP50 gain)

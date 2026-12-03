@@ -1,0 +1,6 @@
+name,weights,changes,precision,recall,mAP50,mAP50-95
+m1_seed0,yolo26s.pt,{'seed': 0},0.618,0.542,0.562,0.270
+m1_seed1,yolo26s.pt,{'seed': 1},0.518,0.564,0.540,0.254
+r1_imgsz960,yolo26s.pt,{'seed': 0;'imgsz': 960},0.534,0.493,0.530,0.254
+r2_brightness,yolo26s.pt,{'seed': 0;'hsv_v': 0.6},0.534,0.571,0.550,0.264
+r3_model_m,yolo26m.pt,{'seed': 0},0.690,0.490,0.559,0.255
